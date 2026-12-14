@@ -17,10 +17,13 @@
 
 ### 仓库文件索引
 - `README.md` — 本文件
+- `HOW_TO_ADD_TO_GROK.md` — **最简单添加步骤**（推荐先看）
 - `FREE_HOSTED_MCP.md` — 立即可用 Hosted MCP 清单
-- `BACKUP_FREE_SERVICES.md` — 完整备用服务与公共 API 列表
+- `BACKUP_FREE_SERVICES.md` — 完整备用服务列表
+- `FREE_PUBLIC_APIS.md` — 无 Key / 免费公共 API 清单
 - `SECURITY_AND_COST.md` — 安全与零成本强制原则
 - `CONFIG_EXAMPLES.md` — 配置示例
+- `EVALUATION_LOG.md` — 项目验证记录
 
 ---
 
@@ -34,18 +37,20 @@
 | Cloudflare Docs | `https://docs.mcp.cloudflare.com/mcp` | 无 | Cloudflare 开发者文档 |
 | Microsoft Learn | `https://learn.microsoft.com/api/mcp` | 无 | Microsoft 官方文档 |
 
+详细添加方法见 `HOW_TO_ADD_TO_GROK.md`。
+
 ---
 
 ## 已验证高星开源项目
 
 | 项目 | Stars | License | 状态 |
 |------|-------|---------|------|
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ~99k | MIT | 活跃（今日有提交） |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ~99k | MIT | 活跃 |
 | [upstash/context7](https://github.com/upstash/context7) | 66k+ | MIT | 活跃 |
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | 35k+ | MIT | 官方，活跃 |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 高星 | MIT | 官方参考实现 |
 
-天气相关零 Key 项目：
+天气零 Key 项目：
 - [cmer81/open-meteo-mcp](https://github.com/cmer81/open-meteo-mcp)
 - [weather-mcp/weather-mcp](https://github.com/weather-mcp/weather-mcp)
 
@@ -53,11 +58,7 @@
 
 ## 免费公共 API（无 Key 优先）
 
-- **Open-Meteo** — 天气 / 空气质量（约 10k/天/IP，非商业）
-- Frankfurter — 汇率
-- PokéAPI、JSONPlaceholder、USGS Earthquake、Nominatim（需合理 User-Agent）
-
-详见 `BACKUP_FREE_SERVICES.md`。
+详见 `FREE_PUBLIC_APIS.md` 与 `BACKUP_FREE_SERVICES.md`。
 
 ---
 
